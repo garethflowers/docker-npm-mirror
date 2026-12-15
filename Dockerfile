@@ -1,4 +1,4 @@
-FROM node:26.12.1-alpine
+FROM node:26.15.0-alpine
 
 CMD [ "node", "/usr/local/bin/verdaccio" ]
 ENTRYPOINT [ "/opt/docker/entrypoint.sh" ]
